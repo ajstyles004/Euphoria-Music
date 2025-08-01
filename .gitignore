@@ -1,0 +1,14 @@
+# Node
+node_modules/
+.env
+dist/
+build/
+
+# Java (backend)
+*.class
+*.jar
+target/
+
+# IDE
+.vscode/
+*.log
