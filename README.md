@@ -174,4 +174,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 💬 Feedback & Contributions
 
-Feel free to fork, star, and open issues or pull requests to contribute!
+Feel free to fork, star, and open issues or pull requests to contribute!.
